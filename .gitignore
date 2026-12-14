@@ -1,0 +1,29 @@
+# Whitelist: ignore everything, then allow only the essential files.
+*
+
+!.gitignore
+
+# controller and test scripts
+!controller.py
+!network.py
+!server.py
+!launch.py
+!new_attack.py
+!stress.py
+
+# notes
+!README.md
+!TODO.md
+
+# P4 programs (sources only; .json / .p4i / _p4rt.txt are rebuilt when network.py starts)
+!p4src/
+!p4src/*.p4
+
+# helpers: topology, traffic generators, detection rules, scoring, nginx config
+!lib/
+!lib/*.py
+!lib/nginx_ft.conf
+
+# trained LightGBM models
+!models/
+!models/*.txt
